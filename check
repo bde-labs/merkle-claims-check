@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+run() { python3 -B -m merkle_claims_check "$@" >/dev/null 2>&1; }
+run samples/valid-oz.json samples/valid-uniswap.json || { echo "expected exit 0 for the valid samples"; fail=1; }
+for f in samples/fail.json samples/fail-oz.json samples/forgery.json; do
+  run "$f"; [ $? -eq 1 ] || { echo "expected exit 1 for $f"; fail=1; }
+done
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fi
+exit $fail
