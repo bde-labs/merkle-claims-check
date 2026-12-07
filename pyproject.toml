@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merkle-claims-check"
+version = "0.1.0"
+description = "Checks synthetic Merkle claim trees and proofs offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["merkle", "claims", "proofs", "validation"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+dependencies = []
+
+[project.scripts]
+merkle-claims-check = "merkle_claims_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/merkle-claims-check"
+Repository = "https://github.com/bde-labs/merkle-claims-check"
+Issues = "https://github.com/bde-labs/merkle-claims-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["merkle_claims_check*"]
