@@ -1,0 +1,8 @@
+{
+"kind": "oz-simple-single",
+"dump": {"format":"standard-v1","leaf_types":["uint256","uint256"],"tree":["0xfca0b23e09c3d6c0d8b6e8d4cd4e89b3b80f73262a9170da21ba6cbcb47da0dc","0x2f0f2676210b6c24028d6e572d1b4f93418e6156aadd5be9e40996247e1d8202","0x57eb02d1845741f163e34a2ffc1de95ce6c104e6ebf1a0197940c7db85cd8fb5","0x84d38288bfc2d0dbffb953282e4834a72a7fd5e9f8000d46139e8490d63b1338","0x7c2f692e7556e0c2b696852d85cc1220d02a4fed78a7d1bbfe299c0fcb8416ad","0x4524f0e45243421c144d4511f181f06209e696ee8a3d8f12ad37d61eb89a019b","0x40321d4e7a6c1e295806afb5559cf768c82a2268830388760ae3452bf469cf66"],"values":[{"value":[1,100],"treeIndex":3},{"value":[2,200],"treeIndex":4},{"value":[3,300],"treeIndex":5},{"value":[4,400],"treeIndex":6}]},
+"expected_root": "0xfca0b23e09c3d6c0d8b6e8d4cd4e89b3b80f73262a9170da21ba6cbcb47da0dc",
+"stated_total": "1000",
+"fields": {"amount":1},
+"proofs": [{"value_index":0,"proof":["0x7c2f692e7556e0c2b696852d85cc1220d02a4fed78a7d1bbfe299c0fcb8416ad","0x57eb02d1845741f163e34a2ffc1de95ce6c104e6ebf1a0197940c7db85cd8fb5"]}]
+}
